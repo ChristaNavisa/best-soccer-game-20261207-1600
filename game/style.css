@@ -1,0 +1,60 @@
+/* Senja Cup r3 — the frame around the canvas: twilight page, centred game. */
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: #0f172a;
+  color: #f1f5f9;
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  display: flex;
+  justify-content: center;
+  padding: 18px 12px 24px;
+}
+
+.frame {
+  width: min(1280px, 100%);
+}
+
+.topbar {
+  display: flex;
+  align-items: baseline;
+  gap: 14px;
+  margin-bottom: 10px;
+}
+
+.topbar h1 {
+  margin: 0;
+  font-size: 26px;
+  letter-spacing: 0.04em;
+  color: #fde68a;
+}
+
+.topbar p {
+  margin: 0;
+  font-size: 14px;
+  color: #94a3b8;
+}
+
+#game {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 12px;
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.55);
+  background: #15803d;
+}
+
+.help {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 18px;
+  margin-top: 10px;
+  font-size: 13px;
+  color: #94a3b8;
+}
+
+.help b {
+  color: #fde68a;
+  font-weight: 600;
+}
